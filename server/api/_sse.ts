@@ -6,7 +6,7 @@ export default defineEventHandler(async (event) => {
   }, 1000)
 
   eventStream.onClosed(async () => {
-    console.log('SSE closed')
+    console.log('💀 SSE closed')
     clearInterval(interval)
     await eventStream.close()
   })
