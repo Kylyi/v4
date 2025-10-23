@@ -1,11 +1,13 @@
 {
-  "name": "v4",
-  "type": "module",
+  "name": "nitro-app",
   "private": true,
   "scripts": {
-    "dev": "npx --yes listhen -w --open ./app.ts"
+    "build": "nitro build",
+    "dev": "nitro dev",
+    "preview": "node .output/server/index.mjs"
   },
-  "dependencies": {
-    "h3": "^1"
+  "devDependencies": {
+    "h3": "^1.15.4",
+    "nitropack": "^2.12.4"
   }
 }
